@@ -1,0 +1,18 @@
+[project]
+name = "rlhf-preference-reward-hack-benchmarks"
+version = "0.1.0"
+description = "RLHF preference ranking schema, multi-turn instruction-drift auditing, and reward-hacking detection benchmarks."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7,<3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,6 @@
+{
+  "name": "RLHF Preference & Reward-Hacking Audit Workbench",
+  "description": "Side-by-side RLHF preference benchmark suite, multi-turn instruction-drift inspector, and evidence-backed schema validator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

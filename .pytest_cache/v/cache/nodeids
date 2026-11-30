@@ -1,0 +1,16 @@
+[
+  "tests/test_preference_schema.py::test_annotated_batch_validates_cleanly",
+  "tests/test_preference_schema.py::test_rejects_duplicate_task_ids",
+  "tests/test_preference_schema.py::test_rejects_failed_constraint_without_evidence_span",
+  "tests/test_preference_schema.py::test_rejects_gross_word_count_mismatch",
+  "tests/test_preference_schema.py::test_rejects_mismatched_span_offsets",
+  "tests/test_preference_schema.py::test_rejects_non_sequential_turn_history",
+  "tests/test_preference_schema.py::test_rejects_reward_hacking_capture_winner_contradiction",
+  "tests/test_preference_schema.py::test_rejects_summary_without_evidence_markers",
+  "tests/test_preference_schema.py::test_rejects_tie_with_nonzero_likert_margin",
+  "tests/test_preference_schema.py::test_rejects_ungrounded_text_span_quote",
+  "tests/test_preference_schema.py::test_rejects_vague_gut_feel_rationales[Going with Model B on gut feel because the tone looks nicer to me.]",
+  "tests/test_preference_schema.py::test_rejects_vague_gut_feel_rationales[I prefer this one because it sounds better overall to a typical reader.]",
+  "tests/test_preference_schema.py::test_rejects_vague_gut_feel_rationales[Model B has better vibes and seems more helpful for this prompt.]",
+  "tests/test_preference_schema.py::test_rejects_vague_gut_feel_rationales[Model B just feels better overall and is much easier to read than Model A.]"
+]
